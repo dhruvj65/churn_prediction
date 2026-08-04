@@ -60,7 +60,3 @@ roc_curve.png                  # Generated: ROC curves for all three models
 shap_feature_importance.png    # Generated: SHAP summary for the best model
 requirements.txt
 ```
-
-## License
-
-MIT — see [LICENSE](LICENSE).
